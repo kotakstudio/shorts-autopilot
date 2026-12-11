@@ -64,7 +64,7 @@ The queue keeps running and sleeps through daily limits. To restart it automatic
 ## Shorts Autopilot PRO
 
 Everything here, plus: a channel checker (scheduled/private/public, flags Shorts over 60 s), analytics reports, a big-question thumbnail generator, safe replacement of scheduled videos, pinned comments on your own videos, a ready-made **Claude Code studio kit** (manager, scriptwriter and fact-checker agents plus a zero-mistake pre-upload checklist) and the complete setup guide.
-→ **Get PRO on Gumroad** (link coming soon)
+→ **[Get PRO on Gumroad ($39)](https://kotakstudio.gumroad.com/l/shorts-autopilot-pro)**
 
 ## License
 
