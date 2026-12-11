@@ -1,0 +1,8 @@
+# One folder = one video. Put the .mp4 (newest one is used) and optionally thumbnail.jpg next to this file.
+title: Why does bread go stale in the fridge?
+description: |
+  Cold air speeds up starch crystallization, so bread turns hard faster in the fridge.
+  #shorts #science
+tags: [shorts, science, food]
+publish_date: 2030-01-05        # uses default_publish_time from config.yaml in your timezone
+# publish_at: 2030-01-05T19:00:00-05:00   # or an exact time WITH timezone offset

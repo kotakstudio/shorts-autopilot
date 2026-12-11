@@ -1,0 +1,12 @@
+# Shorts Autopilot configuration. Copy to config.yaml and edit.
+secrets_dir: ~/.shorts-autopilot      # client_secret.json and tokens live here, never in your project
+timezone: UTC                         # IANA name, e.g. America/New_York, Europe/London, Asia/Jakarta
+default_publish_time: "19:00"         # used when a video only has publish_date
+queue:
+  resume_time: "12:00"                # after YouTube's daily upload limit, the queue resumes next day at this time
+accounts:
+  main:                               # any name you like; used as --account main
+    language: en
+    category_id: "1"                  # 1 = Film & Animation, 22 = People & Blogs, 27 = Education
+    made_for_kids: false
+    default_privacy: private          # private | unlisted | public

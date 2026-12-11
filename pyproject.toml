@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-autopilot"
+version = "1.0.0"
+description = "Schedule and upload YouTube Shorts on autopilot, with a quota-aware queue."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kotak Studio"}]
+dependencies = ["google-api-python-client", "google-auth-oauthlib", "PyYAML", "tzdata; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+pro = ["Pillow"]
+dev = ["pytest"]
+
+[project.scripts]
+autopilot = "shorts_autopilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

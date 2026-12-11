@@ -1,0 +1,6 @@
+# Upload queue. Items run top to bottom. Schedules come from each folder's meta.yaml.
+# Folders are relative to this file. Finished items are remembered in queue.yaml.done,
+# so you can re-run the queue safely; nothing is uploaded twice.
+items:
+  - folder: sample-video
+    account: main
